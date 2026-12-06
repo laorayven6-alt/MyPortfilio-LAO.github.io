@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Mark Rayven Lao.">
+  <title>Mark Rayven Lao | Personal Portfolio</title>
+  <style>
+    :root { --navy:#09264a; --blue:#1264c7; --bright:#287fe8; --pale:#eaf3ff; --ink:#1c2b3d; --muted:#62748a; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:#f5f8fc; line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    .navbar { position:sticky; top:0; z-index:10; display:flex; justify-content:space-between; align-items:center; padding:17px 8%; background:rgba(255,255,255,.96); box-shadow:0 2px 14px rgba(10,40,80,.08); }
+    .brand { color:var(--navy); font-size:1.15rem; font-weight:800; }
+    .nav-links { display:flex; gap:24px; list-style:none; }
+    .nav-links a { color:#40536a; font-size:.93rem; font-weight:600; }
+    .nav-links a:hover { color:var(--blue); }
+    .hero { min-height:570px; padding:70px 8%; display:grid; grid-template-columns:1.15fr .85fr; align-items:center; gap:45px; color:white; background:radial-gradient(circle at 80% 20%,#287fe8 0,transparent 32%),linear-gradient(125deg,#071d39,#104b91 65%,#1768c6); }
+    .eyebrow { color:#b9d8ff; text-transform:uppercase; letter-spacing:3px; font-size:.78rem; font-weight:700; }
+    h1 { font-size:clamp(2.5rem,5vw,4.4rem); line-height:1.08; margin:15px 0; }
+    .hero h2 { font-size:1.25rem; color:#d6e8ff; font-weight:500; margin-bottom:18px; }
+    .hero p { max-width:580px; color:#e3efff; font-size:1.04rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:28px; }
+    .btn { display:inline-block; padding:12px 22px; border-radius:30px; font-weight:700; }
+    .btn-light { background:white; color:var(--blue); }
+    .btn-outline { border:1px solid #c7e0ff; color:white; }
+    .profile-wrap { justify-self:center; padding:10px; border:2px solid rgba(255,255,255,.45); border-radius:28px; transform:rotate(2deg); }
+    .profile { display:block; width:min(310px,70vw); aspect-ratio:4/5; object-fit:cover; object-position:center 30%; border-radius:20px; transform:rotate(-2deg); box-shadow:0 18px 45px rgba(0,0,0,.28); }
+    section { padding:76px 8%; }
+    .section-heading { text-align:center; margin-bottom:38px; }
+    .section-heading span { color:var(--blue); text-transform:uppercase; letter-spacing:2px; font-size:.75rem; font-weight:800; }
+    .section-heading h2 { color:var(--navy); font-size:2rem; margin-top:5px; }
+    .about-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:25px; max-width:1050px; margin:auto; }
+    .panel { background:white; padding:28px; border-radius:18px; box-shadow:0 8px 28px rgba(20,55,95,.07); }
+    .panel h3 { color:var(--navy); margin-bottom:12px; font-size:1.2rem; }
+    .panel p { color:var(--muted); }
+    .info-list { list-style:none; }
+    .info-list li { padding:9px 0; border-bottom:1px solid #edf1f6; color:var(--muted); }
+    .info-list strong { display:inline-block; min-width:105px; color:var(--navy); }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; max-width:1050px; margin:auto; }
+    .interest { text-align:center; }
+    .interest .symbol { font-size:2.2rem; margin-bottom:10px; }
+    .interest h3 { color:var(--navy); margin-bottom:7px; }
+    .interest p { color:var(--muted); font-size:.95rem; }
+    .education { max-width:760px; margin:auto; border-left:3px solid var(--bright); padding:5px 0 5px 25px; }
+    .education h3 { color:var(--navy); }
+    .education p { color:var(--muted); }
+    .contact { text-align:center; background:var(--pale); }
+    .contact p { color:var(--muted); margin:10px auto 22px; max-width:550px; }
+    footer { background:#071d39; color:#d5e5f8; text-align:center; padding:22px 8%; font-size:.9rem; }
+    @media (max-width:760px) {
+      .navbar { padding:14px 5%; flex-direction:column; gap:10px; }
+      .nav-links { gap:14px; flex-wrap:wrap; justify-content:center; }
+      .nav-links a { font-size:.82rem; }
+      .hero { grid-template-columns:1fr; text-align:center; padding:55px 6%; gap:35px; }
+      .hero p { margin:auto; }
+      .actions { justify-content:center; }
+      .profile-wrap { grid-row:1; }
+      .profile { width:min(250px,68vw); }
+      section { padding:58px 6%; }
+      .about-grid,.cards { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="#home">MARK RAYVEN LAO</a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li><li><a href="#interests">Hobbies</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <header class="hero" id="home">
+    <div>
+      <div class="eyebrow">Welcome to my portfolio</div>
+      <h1>Hello, I'm<br>Mark Rayven Lao</h1>
+      <h2>Student | Basketball Enthusiast | Skating</h2>
+      <p>Welcome to my personal website! This is where you can get to know me, my education, interests, and the things I enjoy doing.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="#about">Get to Know Me</a>
+        <a class="btn btn-outline" href="#contact">Contact Me</a>
+      </div>
+    </div>
+    <div class="profile-wrap">
+      <img class="profile" src="https://placehold.co/620x775/09264a/ffffff?text=Mark+Rayven+Lao" alt="Portrait of Mark Rayven Lao">
+    </div>
+  </header>
+  <main>
+    <section id="about">
+      <div class="section-heading"><span>Get to know me</span><h2>About Me</h2></div>
+      <div class="about-grid">
+        <article class="panel">
+          <h3>Who Am I?</h3>
+          <p>My name is Mark Rayven Lao. I am a student of Cebu Technological University – Danao Campus. I enjoy learning new things, improving my skills, and making the most of every opportunity. During my free time, I like playing basketball and skating.</p>
+        </article>
+        <article class="panel">
+          <h3>Personal Information</h3>
+          <ul class="info-list">
+            <li><strong>Name:</strong> Mark Rayven Lao</li>
+            <li><strong>School:</strong> CTU – Danao Campus</li>
+            <li><strong>Hobbies:</strong> Basketball and skating</li>
+            <li><strong>Interests:</strong> Learning and sports</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+    <section id="education" style="background:#edf4fc;">
+      <div class="section-heading"><span>My background</span><h2>Education</h2></div>
+      <div class="education">
+        <h3>🎓 Cebu Technological University – Danao Campus</h3>
+        <p>My school where I continue to learn, develop my knowledge, and build skills for my future.</p>
+      </div>
+    </section>
+    <section id="interests">
+      <div class="section-heading"><span>What I enjoy</span><h2>Hobbies &amp; Interests</h2></div>
+      <div class="cards">
+        <article class="panel interest"><div class="symbol">🏀</div><h3>Playing Basketball</h3><p>I enjoy playing basketball because it helps me practice teamwork, focus, and sportsmanship.</p></article>
+        <article class="panel interest"><div class="symbol">🛹</div><h3>Skating</h3><p>Skating is one of my hobbies because it is enjoyable and gives me a chance to learn new skills.</p></article>
+        <article class="panel interest"><div class="symbol">📚</div><h3>Learning</h3><p>I like discovering new ideas and improving myself through learning and experience.</p></article>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="section-heading"><span>Let's connect</span><h2>Contact Me</h2></div>
+      <p>Thank you for visiting my personal portfolio. Contact information can be added here for people to reach you.</p>
+      <a class="btn btn-light" href="#home" style="background:#1264c7;color:white;">Back to Top ↑</a>
+    </section>
+  </main>
+  <footer><p>© 2026 Mark Rayven Lao. All Rights Reserved.</p><p>Designed and Developed with Passion.</p></footer>
+</body>
+</html>
